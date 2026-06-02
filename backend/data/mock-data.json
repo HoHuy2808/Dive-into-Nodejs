@@ -1,0 +1,306 @@
+[
+  {
+    "customerId": "CUS001",
+    "clientId": "CLIENT_A",
+    "name": "Nguyễn Văn An",
+    "avatar": "https://i.pravatar.cc/150?img=1",
+    "chatMode": "bot",
+    "createdAt": "2024-01-05T08:12:00.000Z"
+  },
+  {
+    "customerId": "CUS002",
+    "clientId": "CLIENT_A",
+    "name": "Trần Thị Bình",
+    "avatar": "https://i.pravatar.cc/150?img=2",
+    "chatMode": "human",
+    "createdAt": "2024-01-06T09:30:00.000Z"
+  },
+  {
+    "customerId": "CUS003",
+    "clientId": "CLIENT_A",
+    "name": "Lê Hoàng Cường",
+    "chatMode": "bot",
+    "createdAt": "2024-01-07T10:15:00.000Z"
+  },
+  {
+    "customerId": "CUS004",
+    "clientId": "CLIENT_B",
+    "name": "Phạm Ngọc Diễm",
+    "avatar": "https://i.pravatar.cc/150?img=4",
+    "chatMode": "human",
+    "createdAt": "2024-01-08T11:00:00.000Z"
+  },
+  {
+    "customerId": "CUS005",
+    "clientId": "CLIENT_B",
+    "name": "Võ Minh Đức",
+    "chatMode": "bot",
+    "createdAt": "2024-01-09T14:20:00.000Z"
+  },
+  {
+    "customerId": "CUS006",
+    "clientId": "CLIENT_B",
+    "name": "Nguyễn Thị Em",
+    "avatar": "https://i.pravatar.cc/150?img=6",
+    "chatMode": "bot",
+    "createdAt": "2024-01-10T16:45:00.000Z"
+  },
+  {
+    "customerId": "CUS007",
+    "clientId": "CLIENT_C",
+    "name": "Trịnh Quốc Phong",
+    "chatMode": "human",
+    "createdAt": "2024-01-11T08:05:00.000Z"
+  },
+  {
+    "customerId": "CUS008",
+    "clientId": "CLIENT_C",
+    "name": "Đặng Thu Giang",
+    "avatar": "https://i.pravatar.cc/150?img=8",
+    "chatMode": "bot",
+    "createdAt": "2024-01-12T09:40:00.000Z"
+  },
+  {
+    "customerId": "CUS009",
+    "clientId": "CLIENT_C",
+    "name": "Ngô Hải Hưng",
+    "chatMode": "bot",
+    "createdAt": "2024-01-13T13:10:00.000Z"
+  },
+  {
+    "customerId": "CUS010",
+    "clientId": "CLIENT_A",
+    "name": "Phan Mỹ Linh",
+    "avatar": "https://i.pravatar.cc/150?img=10",
+    "chatMode": "human",
+    "createdAt": "2024-01-14T15:55:00.000Z"
+  },
+
+  {
+    "customerId": "CUS011",
+    "clientId": "CLIENT_A",
+    "name": "Hoàng Tuấn Kiệt",
+    "chatMode": "bot",
+    "createdAt": "2024-01-15T08:20:00.000Z"
+  },
+  {
+    "customerId": "CUS012",
+    "clientId": "CLIENT_A",
+    "name": "Nguyễn Thảo Mai",
+    "avatar": "https://i.pravatar.cc/150?img=12",
+    "chatMode": "bot",
+    "createdAt": "2024-01-16T09:10:00.000Z"
+  },
+  {
+    "customerId": "CUS013",
+    "clientId": "CLIENT_B",
+    "name": "Đỗ Anh Nam",
+    "chatMode": "human",
+    "createdAt": "2024-01-17T10:30:00.000Z"
+  },
+  {
+    "customerId": "CUS014",
+    "clientId": "CLIENT_B",
+    "name": "Bùi Thanh Nga",
+    "avatar": "https://i.pravatar.cc/150?img=14",
+    "chatMode": "bot",
+    "createdAt": "2024-01-18T11:45:00.000Z"
+  },
+  {
+    "customerId": "CUS015",
+    "clientId": "CLIENT_B",
+    "name": "Lý Quốc Phú",
+    "chatMode": "bot",
+    "createdAt": "2024-01-19T14:00:00.000Z"
+  },
+  {
+    "customerId": "CUS016",
+    "clientId": "CLIENT_C",
+    "name": "Nguyễn Kim Oanh",
+    "avatar": "https://i.pravatar.cc/150?img=16",
+    "chatMode": "human",
+    "createdAt": "2024-01-20T16:25:00.000Z"
+  },
+  {
+    "customerId": "CUS017",
+    "clientId": "CLIENT_C",
+    "name": "Trần Quang Phúc",
+    "chatMode": "bot",
+    "createdAt": "2024-01-21T08:35:00.000Z"
+  },
+  {
+    "customerId": "CUS018",
+    "clientId": "CLIENT_C",
+    "name": "Phạm Thị Quyên",
+    "avatar": "https://i.pravatar.cc/150?img=18",
+    "chatMode": "bot",
+    "createdAt": "2024-01-22T09:50:00.000Z"
+  },
+  {
+    "customerId": "CUS019",
+    "clientId": "CLIENT_A",
+    "name": "Vũ Đức Sơn",
+    "chatMode": "human",
+    "createdAt": "2024-01-23T13:15:00.000Z"
+  },
+  {
+    "customerId": "CUS020",
+    "clientId": "CLIENT_A",
+    "name": "Nguyễn Thị Trang",
+    "avatar": "https://i.pravatar.cc/150?img=20",
+    "chatMode": "bot",
+    "createdAt": "2024-01-24T15:40:00.000Z"
+  },
+
+  {
+    "customerId": "CUS021",
+    "clientId": "CLIENT_D",
+    "name": "Lê Minh Tuấn",
+    "chatMode": "bot",
+    "createdAt": "2024-01-25T08:00:00.000Z"
+  },
+  {
+    "customerId": "CUS022",
+    "clientId": "CLIENT_D",
+    "name": "Nguyễn Hồng Vân",
+    "avatar": "https://i.pravatar.cc/150?img=22",
+    "chatMode": "human",
+    "createdAt": "2024-01-26T09:25:00.000Z"
+  },
+  {
+    "customerId": "CUS023",
+    "clientId": "CLIENT_D",
+    "name": "Trần Quốc Vinh",
+    "chatMode": "bot",
+    "createdAt": "2024-01-27T10:50:00.000Z"
+  },
+  {
+    "customerId": "CUS024",
+    "clientId": "CLIENT_D",
+    "name": "Phạm Thị Yến",
+    "avatar": "https://i.pravatar.cc/150?img=24",
+    "chatMode": "bot",
+    "createdAt": "2024-01-28T11:35:00.000Z"
+  },
+  {
+    "customerId": "CUS025",
+    "clientId": "CLIENT_A",
+    "name": "Ngô Thành Đạt",
+    "chatMode": "human",
+    "createdAt": "2024-01-29T14:10:00.000Z"
+  },
+  {
+    "customerId": "CUS026",
+    "clientId": "CLIENT_A",
+    "name": "Nguyễn Phương Hảo",
+    "avatar": "https://i.pravatar.cc/150?img=26",
+    "chatMode": "bot",
+    "createdAt": "2024-01-30T16:00:00.000Z"
+  },
+  {
+    "customerId": "CUS027",
+    "clientId": "CLIENT_B",
+    "name": "Đinh Văn Khoa",
+    "chatMode": "bot",
+    "createdAt": "2024-02-01T08:45:00.000Z"
+  },
+  {
+    "customerId": "CUS028",
+    "clientId": "CLIENT_B",
+    "name": "Trần Mỹ Lệ",
+    "avatar": "https://i.pravatar.cc/150?img=28",
+    "chatMode": "human",
+    "createdAt": "2024-02-02T09:55:00.000Z"
+  },
+  {
+    "customerId": "CUS029",
+    "clientId": "CLIENT_C",
+    "name": "Nguyễn Văn Long",
+    "chatMode": "bot",
+    "createdAt": "2024-02-03T13:30:00.000Z"
+  },
+  {
+    "customerId": "CUS030",
+    "clientId": "CLIENT_C",
+    "name": "Phan Thị Minh",
+    "avatar": "https://i.pravatar.cc/150?img=30",
+    "chatMode": "bot",
+    "createdAt": "2024-02-04T15:20:00.000Z"
+  },
+
+  {
+    "customerId": "CUS031",
+    "clientId": "CLIENT_D",
+    "name": "Lưu Hoàng Nam",
+    "chatMode": "human",
+    "createdAt": "2024-02-05T08:10:00.000Z"
+  },
+  {
+    "customerId": "CUS032",
+    "clientId": "CLIENT_D",
+    "name": "Nguyễn Thị Ngọc",
+    "avatar": "https://i.pravatar.cc/150?img=32",
+    "chatMode": "bot",
+    "createdAt": "2024-02-06T09:40:00.000Z"
+  },
+  {
+    "customerId": "CUS033",
+    "clientId": "CLIENT_A",
+    "name": "Phạm Quốc Thái",
+    "chatMode": "bot",
+    "createdAt": "2024-02-07T10:55:00.000Z"
+  },
+  {
+    "customerId": "CUS034",
+    "clientId": "CLIENT_A",
+    "name": "Vũ Thị Hạnh",
+    "avatar": "https://i.pravatar.cc/150?img=34",
+    "chatMode": "human",
+    "createdAt": "2024-02-08T11:50:00.000Z"
+  },
+  {
+    "customerId": "CUS035",
+    "clientId": "CLIENT_B",
+    "name": "Trần Nhật Quang",
+    "chatMode": "bot",
+    "createdAt": "2024-02-09T14:35:00.000Z"
+  },
+  {
+    "customerId": "CUS036",
+    "clientId": "CLIENT_B",
+    "name": "Nguyễn Thị Lan",
+    "avatar": "https://i.pravatar.cc/150?img=36",
+    "chatMode": "bot",
+    "createdAt": "2024-02-10T16:10:00.000Z"
+  },
+  {
+    "customerId": "CUS037",
+    "clientId": "CLIENT_C",
+    "name": "Đặng Văn Minh",
+    "chatMode": "human",
+    "createdAt": "2024-02-11T08:25:00.000Z"
+  },
+  {
+    "customerId": "CUS038",
+    "clientId": "CLIENT_C",
+    "name": "Phạm Thị Hoa",
+    "avatar": "https://i.pravatar.cc/150?img=38",
+    "chatMode": "bot",
+    "createdAt": "2024-02-12T09:15:00.000Z"
+  },
+  {
+    "customerId": "CUS039",
+    "clientId": "CLIENT_D",
+    "name": "Nguyễn Thành Công",
+    "chatMode": "bot",
+    "createdAt": "2024-02-13T10:40:00.000Z"
+  },
+  {
+    "customerId": "CUS040",
+    "clientId": "CLIENT_D",
+    "name": "Trần Thị Nhung",
+    "avatar": "https://i.pravatar.cc/150?img=40",
+    "chatMode": "human",
+    "createdAt": "2024-02-14T11:30:00.000Z"
+  }
+]
